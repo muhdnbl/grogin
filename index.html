@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grogin - Organic eCommerce</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- TOP BANNER -->
+    <section class="top-banner">
+        <div class="container">
+            <div class="banner-wrap">
+                <div class="banner-left">
+                    <span>FREE delivery & 40% Discount for next 3 orders! Place your 1st order in.</span>
+                </div>
+                <div class="banner-right">
+                    <span>Until the end of the sale:</span>
+                    <div class="countdown">
+                        <div class="time-unit">
+                            <strong>47</strong>
+                            <small>DAYS</small>
+                        </div>
+                        <div class="time-unit">
+                            <strong>06</strong>
+                            <small>HOURS</small>
+                        </div>
+                        <div class="time-unit">
+                            <strong>52</strong>
+                            <small>MINS</small>
+                        </div>
+                        <div class="time-unit">
+                            <strong>13</strong>
+                            <small>SECS</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>   
+    </section>
+  <!-- TOP NAVIGATION -->
+    <section class="top-nav">
+        <div class="container">
+            <div class="top-nav-wrap">
+                <div class="top-nav-left">
+                    <a href="#">About Us</a>
+                    <a href="#">My account</a>
+                    <a href="#">Wishlist</a>
+                    <span class="delivery-info">We deliver to you every day from <g class="red">7:00 to 23:00</g></span>
+                </div>
+                <div class="top-nav-right">
+                    <a href="#">English <i class="fas fa-chevron-down"></i></a>
+                    <a href="#">USD <i class="fas fa-chevron-down"></i></a>
+                    <a href="#">Order Tracking</a>
+                </div>
+            </div>
+        </div> 
+    </section>
+
+    <!-- MAIN HEADER -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-grid">
+                <!-- Logo -->
+                <a href="#" class="logo">
+                    <img src="./assets/Link → grogin-logo-dark.png.svg" alt="">
+                </a>
+
+                <!-- Location Dropdown -->
+                <div class="location-dropdown">
+                    <img src="./assets/Vector.png" alt="">
+                    <div class="location-text">
+                        <span class="location-label">Deliver to</span>
+                        <span class="location-value">
+                            all
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-wrapper">
+                    <input 
+                        type="text" 
+                        class="search-input" 
+                        placeholder="Search for products, categories or brands..."
+                    >
+                    <button class="search-btn">
+                        <img src="./assets/Search → Button.png" alt="">
+                    </button>
+                </div>
+
+                <!-- Header Icons -->
+                <div class="header-icons">
+                    <a href="#" class="icon-item">
+                        <img src="./assets/Vector (2).png" alt="">
+                        <span class="icon-label">Account</span>
+                    </a>
+                    <a href="#" class="icon-item">
+                        <img src="./assets/Link (1).png" alt="">
+                        <span class="icon-label">Wishlist</span>
+                        <span class="icon-badge">2</span>
+                    </a>
+                    <a href="#" class="icon-item">
+                        <img src="./assets/Link (2).png" alt="">
+                        <span class="icon-label">Your Cart</span>
+                        <span class="icon-badge">3</span>
+                    </a>
+                </div>
+            </div>
+        </div>     
+    </header>
+
+    <!-- MAIN NAVIGATION -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-container">
+                <ul class="nav-menu">
+                    <li>
+                        <a href="#">
+                            Home
+                            <img src="/assets/Vector (1).png" alt="">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="active">
+                            Shop
+                            <img src="/assets/Vector (1).png" alt="">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">Fruits & Vegetables</a>
+                    </li>
+                    <li>
+                        <a href="#">Beverages</a>
+                    </li>
+                    <li>
+                        <a href="#">Blog</a>
+                    </li>
+                    <li>
+                        <a href="#">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="nav-right-links">
+                    <a href="#">
+                        Trending Products
+                        <img src="/assets/Vector (1).png" alt="">
+                    </a>
+                    <a href="#" class="red">
+                        Almost Finished
+                        <span class="sale-label">SALE</span>
+                        <img src="/assets/Vector (1).png" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>  
+    </nav>
+    <section class="wrapper">
+        <div class="spotlight">
+            <div class="left">
+                <!-- Breadcrumb Header -->
+                <div class="breadcrumb">
+                    <a href="#" class="breadcrumb-link">Home</a>
+                    <span class="breadcrumb-separator">›</span>
+                    <span class="breadcrumb-current">Shop</span>
+                </div>
+
+                <!-- Price Filter Widget -->
+                <div class="widget">
+                    <h3 class="widget-title">Widget price filter</h3>
+                    
+                    <div class="price-inputs">
+                        <div class="price-input-group">
+                            <label for="min-price">Min price</label>
+                            <input type="number" id="min-price" value="0" min="0">
+                        </div>
+                        <span class="price-separator">-</span>
+                        <div class="price-input-group">
+                            <label for="max-price">Max price</label>
+                            <input type="number" id="max-price" value="30" min="0">
+                        </div>
+                    </div>
+
+                    <div class="price-slider">
+                        <div class="slider-track"></div>
+                        <div class="slider-range"></div>
+                        <input type="range" id="slider-min" min="0" max="100" value="0" class="slider-input">
+                        <input type="range" id="slider-max" min="0" max="100" value="30" class="slider-input">
+                    </div>
+
+                    <div class="price-filter-footer">
+                        <div class="price-display">Price: $<span id="display-min">0</span> — $<span id="display-max">30</span></div>
+                        <button class="filter-button">Filter</button>
+                    </div>
+                </div>
+
+                <!-- Product Categories -->
+                <div class="widget">
+                    <h3 class="widget-title">Product Categories</h3>
+                    <ul class="category-list">
+                        <li class="category-item">
+                            <label class="category-label">
+                                <input type="checkbox" checked>
+                                <span class="checkbox-custom"></span>
+                                <span class="category-name">Fruits & Vegetables</span>
+                            </label>
+                            <button class="expand-btn">+</button>
+                        </li>
+                        <li class="category-item">
+                            <label class="category-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="category-name">Baby & Pregnancy</span>
+                            </label>
+                        </li>
+                        <li class="category-item">
+                            <label class="category-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="category-name">Beverages</span>
+                            </label>
+                            <button class="expand-btn">+</button>
+                        </li>
+                        <li class="category-item">
+                            <label class="category-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="category-name">Meats & Seafood</span>
+                            </label>
+                            <button class="expand-btn">+</button>
+                        </li>
+                        <li class="category-item">
+                            <label class="category-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="category-name">Biscuits & Snacks</span>
+                            </label>
+                        </li>
+                        <li class="category-item">
+                            <label class="category-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="category-name">Breads & Bakery</span>
+                            </label>
+                            <button class="expand-btn">+</button>
+                        </li>
+                        <li class="category-item">
+                            <label class="category-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="category-name">Breakfast & Dairy</span>
+                            </label>
+                            <button class="expand-btn">+</button>
+                        </li>
+                        <li class="category-item">
+                            <label class="category-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="category-name">Frozen Foods</span>
+                            </label>
+                        </li>
+                        <li class="category-item">
+                            <label class="category-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="category-name">Grocery & Staples</span>
+                            </label>
+                        </li>
+                        <li class="category-item">
+                            <label class="category-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="category-name">Healthcare</span>
+                            </label>
+                        </li>
+                        <li class="category-item">
+                            <label class="category-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="category-name">Household Needs</span>
+                            </label>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Filter by Color -->
+                <div class="widget">
+                    <h3 class="widget-title">Filter by Color</h3>
+                    <ul class="color-list">
+                        <li class="color-item">
+                            <span class="color-dot" style="background-color: #8BC34A;"></span>
+                            <span class="color-name">Green</span>
+                            <span class="color-count">(1)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Filter by Brands -->
+                <div class="widget">
+                    <h3 class="widget-title">Filter by Brands</h3>
+                    <ul class="brand-list">
+                        <li class="brand-item">
+                            <label class="brand-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="brand-name">Fresh</span>
+                            </label>
+                            <span class="brand-count">(1)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Product Status -->
+                <div class="widget">
+                    <h3 class="widget-title">Product Status</h3>
+                    <ul class="status-list">
+                        <li class="status-item">
+                            <label class="status-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="status-name">In Stock</span>
+                            </label>
+                        </li>
+                        <li class="status-item">
+                            <label class="status-label">
+                                <input type="checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span class="status-name">On Sale</span>
+                            </label>
+                        </li>
+                    </ul>
+                </div>
+            </div><!--(left)-->    
+            <div class="right">
+                <!-- Filter Tags -->
+                <div class="filter-tags">
+                    <button class="filter-tag">
+                        <i class="fas fa-times"></i> Clear filters
+                    </button>
+                    <button class="filter-tag">
+                        <i class="fas fa-times"></i> Fruits & Vegetables
+                    </button>
+                </div>
+
+                <!-- Hero Banner -->
+                <section class="hero-banner">
+                    <div class="hero-content">
+                        <span class="hero-badge">Only This Week</span>
+                        <h1>Grocery store with different treasures</h1>
+                        <p>We have prepared special discounts for you on grocery products...</p>
+                        <button class="btn-shop-now">
+                            Shop Now
+                            <img src="./assets/arrow.svg" alt="">
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Products Toolbar -->
+                <div class="products-toolbar">
+                    <div class="results-info">
+                        Showing all 16 results
+                    </div>
+                    <div class="toolbar-right">
+                        <div class="sort-dropdown">
+                            <label>Sort:</label>
+                            <select id="sortSelect">
+                                <option value="latest">Sort by latest</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="rating">Rating</option>
+                            </select>
+                        </div>
+                        <div class="items-dropdown">
+                            <label>Show:</label>
+                            <select id="itemsSelect">
+                                <option value="20">20 Items</option>
+                                <option value="40">40 Items</option>
+                                <option value="60">60 Items</option>
+                            </select>
+                        </div>
+                        <div class="view-toggle">
+                            <button class="view-btn active" data-view="grid">
+                                <img src="./assets/grid.png" alt="">
+                            </button>
+                            <button class="view-btn" data-view="list">
+                                <img src="./assets/grid2.png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+
+                        <div class="product-image">
+                            <img src="./assets/potatoes.jpg" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img1.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img2.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img3.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img4.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img5.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img6.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img7.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Product 9 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img8.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 10 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img9.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 11 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img10.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 12 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img11.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 13 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img12.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 14 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img13.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 15 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+                        <div class="product-image">
+                            <img src="./assets/img14.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star2.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 16 -->
+                    <div class="product-card">
+                        <span class="discount-badge">-75%</span>
+                        <button class="wishlist-btn">
+                            <img src="./assets/love.png" alt="wishlist" class="heart-icon">
+                        </button>
+
+                        <div class="product-image">
+                            <img src="./assets/img15.png" alt="Yellow Potatoes">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Yellow Potatoes Whole Fresh, 5lb Bag</h3>
+                            <div class="product-rating">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                               <img src="./assets/star.png" alt="">
+                                <span class="rating-count">3</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$0.50</span>
+                                <span class="old-price">$1.99</span>
+                            </div>
+                            <button class="stock-btn in-stock">
+                                <img src="./assets/shop.png" alt="">
+                                IN STOCK
+                            </button>
+                        </div>
+                    </div>
+
+            </div><!--(right)-->
+        </div>
+    </section>
+    <section class="footter">
+        <section class="wrapper">
+            <section class="newsletter-section">
+        <div class="newsletter-container">
+            <div class="newsletter-content">
+                <h2>Join our newsletter for £10 offs</h2>
+                <p>Register now to get latest updates on promotions & coupons. Don't worry, we not spam!</p>
+            </div>
+            <div class="newsletter-form-wrapper">
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="input-wrapper">
+                        <img src="./assets/mail.svg" alt="">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn-send">SEND</button>
+                    </div>
+                </form>
+                <p class="form-note">
+                    By subscribing you agree to our 
+                    <a href="#">Terms & Conditions</a> and 
+                    <a href="#">Privacy & Cookies Policy</a>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Main -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <!-- Column 1: Do You Need Help -->
+            <div class="footer-column">
+                <h3>Do You Need Help ?</h3>
+                <p class="footer-description">
+                    Autoseligen syr. Nek diarask fröbomba. Nör antipol kynoda nynat. Pressa fåmoska.
+                </p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <img src="./assets/phone.svg" alt="">
+                        <div class="contact-details">
+                            <span class="contact-label">Monday-Friday: 08am-9pm</span>
+                            <a href="tel:08003003530" class="contact-value">0 800 300-353</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <img src="./assets/mail.svg" alt="">
+                        <div class="contact-details">
+                            <span class="contact-label">Need help with your order?</span>
+                            <a href="mailto:info@example.com" class="contact-value">info@example.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: Make Money with Us -->
+            <div class="footer-column">
+                <h3>Make Money with Us</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Sell on Grogin</a></li>
+                    <li><a href="#">Sell Your Services on Grogin</a></li>
+                    <li><a href="#">Sell on Grogin Business</a></li>
+                    <li><a href="#">Sell Your Apps on Grogin</a></li>
+                    <li><a href="#">Become an Affiliate</a></li>
+                    <li><a href="#">Advertise Your Products</a></li>
+                    <li><a href="#">Self-Publish with Us</a></li>
+                    <li><a href="#">Become an Blowwe Vendor</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Let Us Help You -->
+            <div class="footer-column">
+                <h3>Let Us Help You</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Accessibility Statement</a></li>
+                    <li><a href="#">Your Orders</a></li>
+                    <li><a href="#">Returns & Replacements</a></li>
+                    <li><a href="#">Shipping Rates & Policies</a></li>
+                    <li><a href="#">Refund and Returns Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms and Conditions</a></li>
+                    <li><a href="#">Cookie Settings</a></li>
+                    <li><a href="#">Help Center</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Get to Know Us -->
+            <div class="footer-column">
+                <h3>Get to Know Us</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Careers for Grogin</a></li>
+                    <li><a href="#">About Grogin</a></li>
+                    <li><a href="#">Investor Relations</a></li>
+                    <li><a href="#">Grogin Devices</a></li>
+                    <li><a href="#">Customer reviews</a></li>
+                    <li><a href="#">Social Responsibility</a></li>
+                    <li><a href="#">Store Locations</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 5: Download our app -->
+            <div class="footer-column">
+                <h3>Download our app</h3>
+                <div class="app-buttons">
+                    <a href="#" class="app-btn">
+                        <img src="./assets/playstore.svg" alt="Get it on Google Play">
+                        <div class="app-info">
+                            <span class="app-text">Download App Get</span>
+                            <span class="discount">-10% Discount</span>
+                        </div>
+                    </a>
+                    <a href="#" class="app-btn">
+                        <img src="./assets/appstore.svg" alt="Download on App Store">
+                        <div class="app-info">
+                            <span class="app-text">Download App Get</span>
+                            <span class="discount">-20% Discount</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="social-section">
+                    <p class="social-title">Follow us on social media:</p>
+                    <div class="social-links">
+                        <a href="#" class="social-btn facebook">
+                            <img src="./assets/facebook.png" alt="">
+                        </a>
+                        <a href="#" class="social-btn twitter">
+                            <img src="./assets/twitter.png" alt="">
+                        </a>
+                        <a href="#" class="social-btn instagram">
+                            <img src="./assets/instagram.png" alt="">
+                        </a>
+                        <a href="#" class="social-btn linkedin">
+                            <img src="./assets/linkedin.png" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <div class="footer-bottom-container">
+            <div class="left">
+                <div class="copyright">
+                    <p>
+                        Copyright 2024 © Grogin WooCommerce WordPress Theme. All right reserved. 
+                        Powered by <a href="#" class="theme-link">KLBTheme</a>.
+                    </p>
+                </div>
+                <div class="payment-methods">
+                    <img src="./assets/visa.svg" alt="Visa" class="payment-icon">
+                    <img src="./assets/master-card.svg" alt="Mastercard" class="payment-icon">
+                    <img src="./assets/paypal.svg" alt="PayPal" class="payment-icon">
+                    <img src="./assets/skrill.svg" alt="Skrill" class="payment-icon">
+                    <img src="./assets/Klarna.svg" alt="Klarna" class="payment-icon">
+                </div>
+            </div>
+            <div class="right">
+                <div class="footer-bottom-links">
+                    <a href="#">Terms and Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Order Tracking</a>
+                </div>
+            </div>
+        </div>
+    </div>
+        </section>
+    </section>
+    <script src="./js/script.js"></script>
+</body>
+</html>
